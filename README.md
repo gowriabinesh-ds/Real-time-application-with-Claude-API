@@ -17,7 +17,7 @@ So I built one.
 
 ## 💡 What It Does
 
-The **NHS Letter & Test Result Explainer** takes any NHS document — pasted as text, uploaded as a PDF, or photographed — and returns a warm, structured, plain-English explanation.
+The **NHS Letter & Test Result Explainer** takes any NHS document - pasted as text, uploaded as a PDF, or photographed - and returns a warm, structured, plain-English explanation.
 
 Every response is structured into five clear sections:
 
