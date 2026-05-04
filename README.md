@@ -104,7 +104,7 @@ User Input (text / PDF / image)
 | **Urgency Detection** | Pre-API keyword scan with visual warning banner |
 | **File Upload Support** | PDF and image reading via Claude's vision capability |
 | **Modular Code** | All logic in `utils.py`, notebook stays clean and readable |
-| **Interactive UI** | Panel widgets with callbacks — runs as a web app |
+| **Interactive UI** | Panel widgets with callbacks - runs as a web app |
 
 ---
 
@@ -205,10 +205,6 @@ Keeping all helper functions in `utils.py` made the system cleaner, easier to de
 
 This tool provides plain-English explanations only. It is **not** a substitute for professional medical advice. Always consult your GP, nurse, or specialist with any concerns about your health.
 
-
 ---
 
-This is a portfolio project — an experiment in applying Generative AI to a real-world NHS problem.
-
-
-*If you found this useful or have feedback, feel free to open an issue or connect on LinkedIn.*
+This is a portfolio project - an experiment in applying Generative AI to a real-world NHS problem.
